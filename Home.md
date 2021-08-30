@@ -8,5 +8,5 @@ This wiki is the documentation for all ku-polls project developers.
 
 [Requirements](./requirements)
 
-[Iteration Plan](./iteration-plan)
-* [Iteration 1](./iteration-plan/iter1)
+Iteration Plan
+* [Iteration 1](./iteration1)
