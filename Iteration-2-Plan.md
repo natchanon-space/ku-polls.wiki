@@ -7,7 +7,7 @@
 
 1. The `Question` has `end_date` attribute which is the ending date for voting.
 2. The `Question` has the following methods:
-  - `is_publish` returns `True` if the current date is on or after the question’s publication date
+  - `is_published` returns `True` if the current date is on or after the question’s publication date
   - `can_vote` returns `True` if voting is currently allowed for this question
 3. The UI has been improved.
 
