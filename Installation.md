@@ -35,7 +35,7 @@ After you get virtual environment for this project, do this following procedure.
   ```
 3. Load initial data
   ```
-  (venv) $ python manage.py loaddata questions
+  (venv) $ python manage.py loaddata polls
   ```
 
 
