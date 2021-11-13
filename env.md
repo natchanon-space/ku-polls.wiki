@@ -1,4 +1,4 @@
-`.env` exmample file
+`.env` example file
 ```config
 DEBUG = True
 SECRET_KEY = YOUR-SECRET-KEY
