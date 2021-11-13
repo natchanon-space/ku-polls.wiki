@@ -10,6 +10,8 @@ This wiki is the documentation for all ku-polls project developers.
 
 [Installation](./installation)
 
+[`.env` example](./env)
+
 Iteration Plans
 * [Iteration 1](./iteration-1-plan)
 * [Iteration 2](./iteration-2-plan)
